@@ -44,6 +44,7 @@ npx skills update -g
 - 现代 Web 指南 https://github.com/googlechrome/modern-web-guidance
 - Vercel 品牌设计指南 https://vercel.com/design.md
 - 界面设计技能 https://github.com/ibelick/ui-skills
+- 动效与界面设计技能 https://github.com/emilkowalski/skills
 - Agent 自动化浏览器 https://agent-browser.dev
 - 任务编排 https://github.com/backnotprop/pstack
 - 逆向工程 https://github.com/morluto/rea
