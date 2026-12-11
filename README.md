@@ -33,10 +33,10 @@ npx skills add jerryshell/skills/docstyle
 npx skills update
 ```
 
-全局：
+全局，`--discover` 会一并安装已跟踪 Git 源中新增的技能：
 
 ```bash
-npx skills update -g
+npx skills update -g --discover
 ```
 
 ## 相关
