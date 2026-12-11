@@ -4,11 +4,10 @@
 
 来源：`https://github.com/backnotprop/pstack/blob/main/skills/unslop/SKILL.md`
 许可：MIT License，版权归 `backnotprop/pstack` 所有
-本地副本：`~/.agents/skills/unslop/SKILL.md`
 
 规则编号是稳定标识，其他技能会引用编号。删除某条规则时保留编号空缺。
 
-第 13 条（破折号）和第 18 条（表情符号）同时是 `SKILL.md` 强制规则第 6 节，按强制规则执行。第 19 条只针对英文引号：中文正文仍用直角引号 `「」`，见 `SKILL.md` 第 1 节。
+第 13 条（破折号）和第 18 条（表情符号）同时是 `SKILL.md` 强制规则第 6 节。第 19 条只针对英文引号：中文正文仍用直角引号 `「」`。
 
 ## 规则清单
 
