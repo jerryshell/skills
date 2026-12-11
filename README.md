@@ -10,7 +10,7 @@ npx skills add jerryshell/skills -y -g
 
 ## 个别选装
 
-- **docstyle**：中文技术文档、产品文案与界面文案的写作与审阅规范，并清除中文和英文文本中的 AI 腔调、表情符号和破折号。
+- **docstyle**：中文技术文档、产品文案与界面文案的写作与审阅规范，并清除中文和英文文本中的 AI 腔调。
 
   ```bash
   npx skills add jerryshell/skills/docstyle
